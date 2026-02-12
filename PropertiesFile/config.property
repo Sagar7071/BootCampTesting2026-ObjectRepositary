@@ -1,0 +1,8 @@
+ChromeDriver = C:\BootcampSeleniumTesting2026\ObjectRepositarySelineumWebDriver\ChromeBrowserJars\chromedriver.exe
+EdgeDriver = C:\BootcampSeleniumTesting2026\ObjectRepositarySelineumWebDriver\EdgeBrowserJars\msedgedriver.exe
+FirefoxDriver = C:\BootcampSeleniumTesting2026\ObjectRepositarySelineumWebDriver\FirefoxBrowserJars\geckodriver.exe
+BaseUrl = https://www.login.hiox.com/login?referrer=easycalculation.com
+Uname = log_email
+Psd = log_password
+signIn = //input[@name='log_submit']
+ExcelPath = ""
